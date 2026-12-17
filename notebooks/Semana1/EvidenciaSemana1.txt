@@ -1,0 +1,160 @@
+# Semana 1 - Desarrollo de API y Pruebas Automatizadas
+
+## Descripción general
+
+Durante la primera semana se desarrolló una API REST para la gestión de tareas utilizando FastAPI. Además, se implementaron pruebas automatizadas con Pytest para validar el correcto funcionamiento de los diferentes endpoints.
+
+La actividad permitió comprender los fundamentos del desarrollo de APIs, las operaciones CRUD y el uso de herramientas de Inteligencia Artificial como apoyo al aprendizaje y a la programación.
+
+---
+
+## Objetivo
+
+Construir una API para la gestión de tareas y aplicar conceptos básicos de automatización de pruebas utilizando Python y FastAPI.
+
+---
+
+## Tecnologías utilizadas
+
+- Python
+- FastAPI
+- Pytest
+- TestClient
+- GitHub Copilot
+- Inteligencia Artificial Generativa
+
+---AQ.Ab8RN6KVM9-h0duzkreDKu1X6aVLJsktU7-2ne4quKJ3mkdHWQ
+
+## Funcionalidades implementadas
+
+### Crear tareas
+
+Endpoint:
+
+```http
+POST /tareas
+```
+
+Permite registrar una nueva tarea en el sistema.
+
+---
+
+### Listar tareas
+
+Endpoint:
+
+```http
+GET /tareas
+```
+
+Permite obtener todas las tareas registradas.
+
+---
+
+### Consultar tarea por ID
+
+Endpoint:
+
+```http
+GET /tareas/{id}
+```
+
+Permite consultar una tarea específica utilizando su identificador.
+
+---
+
+### Actualizar tarea
+
+Endpoint:
+
+```http
+PUT /tareas/{id}
+```
+
+Permite modificar el estado o la información de una tarea existente.
+
+---
+
+### Eliminar tarea
+
+Endpoint:
+
+```http
+DELETE /tareas/{id}
+```
+
+Permite eliminar una tarea previamente registrada.
+
+---
+
+## Automatización de pruebas
+
+Se desarrollaron pruebas automatizadas utilizando Pytest y TestClient para verificar el comportamiento de la API.
+
+Pruebas implementadas:
+
+- test_crear_y_listar()
+- test_buscar_por_id()
+- test_completar_tarea()
+- test_eliminar_tarea()
+
+Resultado obtenido:
+
+```text
+4 passed
+```
+
+Todas las pruebas fueron ejecutadas exitosamente.
+
+---
+
+## Uso de Inteligencia Artificial
+
+Durante el desarrollo del proyecto se utilizaron herramientas de IA para:
+
+- Comprender conceptos de Python.
+- Entender FastAPI.
+- Explicar el funcionamiento de TestClient.
+- Diseñar pruebas automatizadas.
+- Implementar funcionalidades CRUD.
+- Comparar distintos modelos de Inteligencia Artificial.
+
+---
+
+## Comparación de modelos de IA
+
+Se realizaron actividades comparativas utilizando:
+
+- ChatGPT
+- Gemini
+- DeepSeek
+
+Las comparaciones se enfocaron en:
+
+- Explicación de assert.
+- Uso de cliente.get() y cliente.post().
+- Generación de endpoints FastAPI.
+- Calidad de explicaciones técnicas.
+- Utilidad para QA Automation.
+
+Se concluyó que cada modelo presenta fortalezas diferentes dependiendo del objetivo de aprendizaje y nivel técnico del usuario.
+
+---
+
+## Aprendizajes obtenidos
+
+Durante la actividad se comprendieron conceptos relacionados con:
+
+- APIs REST.
+- FastAPI.
+- CRUD.
+- Métodos HTTP.
+- JSON.
+- Pytest.
+- TestClient.
+- Assert.
+- Automatización de pruebas.
+- Uso responsable de Inteligencia Artificial.
+
+---
+
