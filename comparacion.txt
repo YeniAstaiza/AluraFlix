@@ -1,0 +1,50 @@
+# Comparación de herramientas de Inteligencia Artificial - Semana 1
+
+Durante la primera semana de mi formación exploré diferentes herramientas de inteligencia artificial, principalmente **ChatGPT, Gemini y DeepSeek**, con el propósito de conocer cómo podían ayudarme en el aprendizaje de programación y automatización de pruebas.
+
+Quise comparar cómo cada herramienta explicaba conceptos relacionados con Python, FastAPI y Pytest, y cómo podía aprovechar sus respuestas para resolver dudas durante el desarrollo de mi proyecto.
+
+Una de las actividades que realicé fue comprender el funcionamiento de `assert` en Python. Aprendí que esta instrucción permite comprobar si una condición se cumple, algo fundamental cuando se desarrollan pruebas automatizadas.
+
+También profundicé en los métodos HTTP, como `GET`, `POST`, `PUT` y `DELETE`, que utilicé para construir mi API de gestión de tareas.
+
+### Mi experiencia con las herramientas
+
+**ChatGPT**
+
+Lo utilicé como apoyo para comprender conceptos de programación y resolver dudas relacionadas con el código.
+
+Me resultó útil porque pude solicitar explicaciones más sencillas y ejemplos prácticos para entender mejor el funcionamiento de FastAPI y Pytest.
+
+**Gemini**
+
+Lo exploré como una alternativa para consultar conceptos técnicos y conocer otras formas de explicar o solucionar problemas de programación.
+
+**DeepSeek**
+
+Lo utilicé para comparar explicaciones relacionadas con Python y analizar diferentes alternativas para comprender el código.
+
+### ¿Cómo puedo aplicar la IA en QA?
+
+Durante esta actividad comprendí que puedo utilizar la inteligencia artificial como apoyo en diferentes tareas de aseguramiento de calidad.
+
+Por ejemplo:
+
+- Comprender errores que aparecen al ejecutar pruebas automatizadas.
+- Obtener ideas para crear nuevos casos de prueba.
+- Aprender a utilizar herramientas como Pytest.
+- Analizar las respuestas de una API.
+- Documentar funcionalidades.
+- Comprender fragmentos de código que todavía no conozco.
+
+### Lo que aprendí
+
+Uno de mis principales aprendizajes fue comprender que **la inteligencia artificial puede ayudarme a programar y resolver problemas, pero no debo confiar completamente en todas sus respuestas**.
+
+Es importante que revise el código, lo ejecute y compruebe que realmente funciona.
+
+También aprendí que una misma pregunta puede recibir diferentes explicaciones dependiendo de la herramienta que utilice.
+
+Por eso considero importante comparar las respuestas, analizar las alternativas y elegir aquellas que realmente me permitan comprender y solucionar el problema.
+
+Esta primera experiencia me permitió ampliar mis conocimientos y descubrir cómo puedo integrar la inteligencia artificial en mi aprendizaje y en mis actividades relacionadas con QA Automation.
